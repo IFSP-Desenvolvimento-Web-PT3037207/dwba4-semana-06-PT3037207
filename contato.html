@@ -2,20 +2,93 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>CONTATO - IFSP - Pirituba</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - IFSP Pirituba</title>
     <link rel="icon" href="img/logo.jpg">
 </head>
 <body>
+
     <div style="max-width: 1000px; margin: 0 auto; padding: 20px;">
+
         <header>
-            <div style="text-align: right;">
+            <div style="text-align: right; margin-bottom: 20px;">
                 <nav>
                     <a href="index.html">HOME</a> | 
+                    <a href="eventos.html">EVENTOS</a> | 
                     <a href="contato.html">CONTATO</a> | 
-                    <a href="sobre.html">SOBRE</a>
+                    <a href="sobre.html">SOBRE</a> | 
+                    <a href="https://suap.ifsp.edu.br/" target="_blank">ENTRAR</a>
                 </nav>
             </div>
+
+            <img src="img/Logo.jpg" alt="Logo IFSP">
         </header>
+
+        <main>
+            <section>
+                <h1>Mande uma mensagem</h1>
+
+                <form>
+                    <ul>
+                        <li>
+                            <label>Nome:</label>
+                            <input type="text" required>
+                        </li>
+                        <br>
+                        <li>
+                            <label>Email:</label>
+                            <input type="email" required>
+                        </li>
+                        <br>
+                        <li>
+                            <label>Telefone:</label>
+                            <input type="tel" placeholder="(99) 99999-9999" required>
+                        </li>
+                        <br>
+                        <li>
+                            <label>Assunto:</label>
+                            <select required>
+                                <option value="">-- Selecione --</option>
+                                <option value="reclamacao">Reclamação</option>
+                                <option value="sugestao">Sugestão</option>
+                            </select>
+                        </li>
+                        <br>
+                        <li>
+                            <label>Mensagem:</label><br>
+                            <textarea rows="5" cols="40" required></textarea>
+                        </li>
+                        <br>
+                        <li>
+                            <fieldset style="border: 2px solid black; width: fit-content;">
+                                <legend>Opções de Resposta</legend>
+                                <input type="checkbox" name="resposta" value="email"> E-mail
+                                <input type="checkbox" name="resposta" value="telefone"> Telefone
+                            </fieldset>
+                            <br>
+                            <li>
+                                <button type="submit">Enviar</button>
+                            </li>
+                        </li>
+                    </ul>
+
+                    <br>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <div>             
+                <a href="https://www.facebook.com/ifsppirituba" target="_blank">
+                    <img src="img/facebook.png" alt="Facebook" width="40">
+                </a>
+            </div>
+            <div>
+                <p>IFSP - Câmpus Pirituba - Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100</p>
+            </div>
+        </footer>
+
     </div>
+
 </body>
 </html>

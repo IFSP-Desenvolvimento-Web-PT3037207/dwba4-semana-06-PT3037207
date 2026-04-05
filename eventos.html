@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos - IFSP Pirituba</title>
+    <link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+
+    <div style="max-width: 1000px; margin: 0 auto; padding: 20px;">
+
+        <header>
+            <div style="text-align: right; margin-bottom: 20px;">
+                <nav>
+                    <a href="index.html">HOME</a> | 
+                    <a href="index.html#eventos">EVENTOS</a> | 
+                    <a href="contato.html">CONTATO</a> | 
+                    <a href="sobre.html">SOBRE</a> | 
+                    <a href="https://suap.ifsp.edu.br/" target="_blank">ENTRAR</a>
+                </nav>
+            </div>
+
+            <img src="img/Logo.jpg" alt="Logo IFSP">
+        </header>
+
+        <main>
+            <section id="eventos">
+                <h1>Inscreva-se</h1>
+
+                <form>
+                    <fieldset style="border: 2px solid black;">
+                        <legend>Evento</legend>
+                        <label>Selecione o Evento:</label>
+                        <select required>
+                            <option value="">-- Selecione --</option>
+                            <option value="voe">Voe sem asas</option>
+                            <option value="festa">Festa junina</option>
+                            <option value="semana">Semana de tecnologia</option>
+                        </select>
+                    </fieldset>
+
+                    <br>
+
+                    <fieldset style="border: 2px solid black;">
+                        <legend>Informações de Acesso</legend>
+                        <p>
+                            <label>Usuário:</label>
+                            <input type="text" placeholder="Digite seu usuário" required>
+                        </p>
+                        <p>
+                            <label>Senha:</label>
+                            <input type="password" required>
+                        </p>
+                        <p>
+                            <label>Confirmar Senha:</label>
+                            <input type="password" required>
+                        </p>
+                    </fieldset>
+
+                    <br>
+
+                    <fieldset style="border: 2px solid black;">
+                        <legend>Informações Pessoais</legend>
+                        <p>
+                            <label>Nome Completo:</label>
+                            <input type="text" size="40" required>
+                        </p>
+                        <p>
+                            <label>E-mail:</label>
+                            <input type="email" required>
+                        </p>
+                        <p>
+                            <label>Celular:</label>
+                            <input type="tel" placeholder="(99) 99999-9999" required>
+                        </p>
+                        
+                        <fieldset style="border: 2px solid black;">
+                            <legend>Sexo</legend>
+                            <input type="radio" name="sexo" value="M" required> Masculino
+                            <input type="radio" name="sexo" value="F" required> Feminino
+                        </fieldset>
+
+                        <p>
+                            <label>Data de Nascimento:</label>
+                            <input type="date" required>
+                        </p>
+                        <p>
+                            <label>Cor favorita:</label>
+                            <input type="color" required>
+                        </p>
+                        <p>
+                            <label>Perfil do GitHub:</label>
+                            <input type="url" placeholder="https://github.com/seu-usuario" required>
+                        </p>
+                    </fieldset>
+
+                    <br>
+
+                    <button type="submit">Inscrever</button>
+                    <button type="reset">Limpar</button>
+                </form>
+            </section>
+        </main>
+<br>
+        <footer>
+            <div>             
+                <a href="https://www.facebook.com/ifsppirituba" target="_blank">
+                    <img src="img/facebook.png" alt="Facebook" width="40">
+                </a>
+            </div>
+            <div>
+                <p>IFSP - Câmpus Pirituba - Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
