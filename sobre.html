@@ -2,20 +2,29 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>SOBRE - IFSP - Pirituba</title>
-    <link rel="icon" href="img/logo.jpg">
+    <title>Entrar - IFSP Pirituba</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-    <div style="max-width: 1000px; margin: 0 auto; padding: 20px;">
-        <header>
-            <div style="text-align: right;">
-                <nav>
-                    <a href="index.html">HOME</a> | 
-                    <a href="contato.html">CONTATO</a> | 
-                    <a href="sobre.html">SOBRE</a>
-                </nav>
-            </div>
-        </header>
-    </div>
+
+    <header id="header-placeholder"></header>
+
+    <main class="main-puro">
+        <h1>SOBRE</h1>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        function carregarComponente(id, arquivo) {
+            fetch(arquivo)
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById(id).innerHTML = data;
+                });
+        }
+        carregarComponente('header-placeholder', 'header.html');
+        carregarComponente('footer-placeholder', 'footer.html');
+    </script>
 </body>
 </html>

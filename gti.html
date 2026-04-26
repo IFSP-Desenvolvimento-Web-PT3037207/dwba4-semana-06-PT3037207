@@ -2,38 +2,34 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GTI - IFSP - Pirituba</title>
     <link rel="icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-    <div style="max-width: 1000px; margin: 0 auto; padding: 20px;">
-        <header>
-            <div style="text-align: right;">
-                <nav>
-                    <a href="index.html">HOME</a> | 
-                    <a href="eventos.html">EVENTOS</a> | 
-                    <a href="contato.html">CONTATO</a> | 
-                    <a href="sobre.html">SOBRE</a> | 
-                    <a href="entrar.html">ENTRAR</a>
-                </nav>
-            </div>
-        </header>
 
-        <main>
-            <h1>Gestão em Tecnologia da Informação</h1>
-            <p>Objetivo geral:</p>
-            <p>O curso busca formar gestores que compreendam os processos de negócios e as soluções tecnológicas. O objetivo é capacitar o aluno para gerenciar projetos de sistemas, administrar infraestruturas de TI e alinhar as estratégias de tecnologia com as metas da empresa, focando em governança e segurança da informação.</p>
-        </main>
-                <footer>
-            <div>             
-                <a href="https://www.facebook.com/ifsppirituba" target="_blank">
-                    <img src="img/facebook.png" alt="Facebook" width="40">
-                </a>
-            </div>
-            <div>
-                <p>IFSP - Câmpus Pirituba - Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100</p>
-            </div>
-        </footer>
-    </div>
+    <header id="header-placeholder"></header>
+<br><br><br>
+<main class="main-puro">
+    <h1>Gestão em Tecnologia da Informação</h1>
+    <p><b>Objetivo Geral:</b></p>
+    <p>Este curso superior de tecnologia visa formar gestores capazes de implementar e administrar soluções de TI que estejam alinhadas aos objetivos estratégicos das organizações. O currículo abrange desde a infraestrutura de redes e segurança de dados até a gestão de projetos e governança de TI. O profissional formado será apto a liderar equipes técnicas, analisar riscos tecnológicos e definir investimentos em hardware e software que otimizem os resultados do negócio, servindo como uma ponte entre a diretoria da empresa e o departamento técnico.</p>
+</main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        function carregarComponente(id, arquivo) {
+            fetch(arquivo)
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById(id).innerHTML = data;
+                });
+        }
+
+        carregarComponente('header-placeholder', 'header.html');
+        carregarComponente('footer-placeholder', 'footer.html');
+    </script>
 </body>
 </html>

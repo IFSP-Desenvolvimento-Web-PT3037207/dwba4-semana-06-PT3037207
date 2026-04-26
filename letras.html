@@ -2,38 +2,34 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>LETRAS - IFSP - Pirituba</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letras - IFSP - Pirituba</title>
     <link rel="icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-    <div style="max-width: 1000px; margin: 0 auto; padding: 20px;">
-        <header>
-            <div style="text-align: right;">
-                <nav>
-                    <a href="index.html">HOME</a> | 
-                    <a href="eventos.html">EVENTOS</a> | 
-                    <a href="contato.html">CONTATO</a> | 
-                    <a href="sobre.html">SOBRE</a> | 
-                    <a href="entrar.html">ENTRAR</a>
-                </nav>
-            </div>
-        </header>
 
-        <main>
-            <h1>Letras</h1>
-            <p>Objetivo geral:</p>
-            <p>O curso de Licenciatura em Letras (Português/Inglês) tem como objetivo principal a formação de professores para atuar no Ensino Fundamental e Médio. O foco está no domínio da linguagem, na análise literária e na reflexão crítica sobre os processos de ensino e aprendizagem de línguas e literaturas.</p>
-        </main>
-                <footer>
-            <div>             
-                <a href="https://www.facebook.com/ifsppirituba" target="_blank">
-                    <img src="img/facebook.png" alt="Facebook" width="40">
-                </a>
-            </div>
-            <div>
-                <p>IFSP - Câmpus Pirituba - Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100</p>
-            </div>
-        </footer>
-    </div>
+    <header id="header-placeholder"></header>
+<br><br><br>
+<main class="main-puro">
+    <h1>Letras - Português e Inglês</h1>
+    <p><b>Objetivo Geral:</b></p>
+    <p>O curso de Licenciatura em Letras tem como foco a formação de professores para o ensino fundamental e médio, além de profissionais da linguagem. O currículo explora profundamente a estrutura das línguas portuguesa e inglesa, suas respectivas literaturas e o contexto histórico de cada idioma. O estudante desenvolve competências críticas para a análise de textos, tradução e revisão, além de dominar as metodologias pedagógicas necessárias para atuar em sala de aula, promovendo a democratização do conhecimento e o domínio da norma culta e suas variantes.</p>
+</main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        function carregarComponente(id, arquivo) {
+            fetch(arquivo)
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById(id).innerHTML = data;
+                });
+        }
+
+        carregarComponente('header-placeholder', 'header.html');
+        carregarComponente('footer-placeholder', 'footer.html');
+    </script>
 </body>
 </html>

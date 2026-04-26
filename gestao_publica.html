@@ -2,38 +2,34 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Gestao Publica - IFSP - Pirituba</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão Pública - IFSP - Pirituba</title>
     <link rel="icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-    <div style="max-width: 1000px; margin: 0 auto; padding: 20px;">
-        <header>
-            <div style="text-align: right;">
-                <nav>
-                    <a href="index.html">HOME</a> | 
-                    <a href="eventos.html">EVENTOS</a> | 
-                    <a href="contato.html">CONTATO</a> | 
-                    <a href="sobre.html">SOBRE</a> | 
-                    <a href="entrar.html">ENTRAR</a>
-                </nav>
-            </div>
-        </header>
 
-        <main>
-            <h1>Gestão Pública</h1>
-            <p>Objetivo geral:</p>
-            <p>Este curso forma profissionais para atuar na administração do Estado e de organizações do terceiro setor. O objetivo é capacitar o gestor para planejar, implementar e avaliar políticas públicas, sempre prezando pela ética, transparência e eficiência no uso dos recursos públicos em benefício da sociedade.</p>
-        </main>
-                <footer>
-            <div>             
-                <a href="https://www.facebook.com/ifsppirituba" target="_blank">
-                    <img src="img/facebook.png" alt="Facebook" width="40">
-                </a>
-            </div>
-            <div>
-                <p>IFSP - Câmpus Pirituba - Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100</p>
-            </div>
-        </footer>
-    </div>
+    <header id="header-placeholder"></header>
+<br><br><br>
+<main class="main-puro">
+    <h1>Tecnologia em Gestão Pública</h1>
+    <p><b>Objetivo Geral:</b></p>
+    <p>O curso de Gestão Pública prepara o cidadão para atuar na administração de órgãos governamentais e instituições do terceiro setor. O foco principal é o aprendizado sobre leis de licitação, transparência, orçamento público e políticas sociais. O gestor público formado pelo IFSP será capaz de planejar e executar ações que melhorem a qualidade dos serviços oferecidos à população, sempre pautado pela ética, pela eficiência administrativa e pelo cumprimento da legislação vigente, visando o bem-estar social e o desenvolvimento regional sustentável.</p>
+</main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        function carregarComponente(id, arquivo) {
+            fetch(arquivo)
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById(id).innerHTML = data;
+                });
+        }
+
+        carregarComponente('header-placeholder', 'header.html');
+        carregarComponente('footer-placeholder', 'footer.html');
+    </script>
 </body>
 </html>

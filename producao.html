@@ -2,38 +2,34 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>EG - IFSP - Pirituba</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engenharia de Produção - IFSP - Pirituba</title>
     <link rel="icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-    <div style="max-width: 1000px; margin: 0 auto; padding: 20px;">
-        <header>
-            <div style="text-align: right;">
-                <nav>
-                    <a href="index.html">HOME</a> | 
-                    <a href="eventos.html">EVENTOS</a> | 
-                    <a href="contato.html">CONTATO</a> | 
-                    <a href="sobre.html">SOBRE</a> | 
-                    <a href="entrar.html">ENTRAR</a>
-                </nav>
-            </div>
-        </header>
 
-        <main>
-            <h1>Engenharia de Produção</h1>
-            <p>Objetivo geral:</p>
-            <p>A Engenharia de Produção dedica-se ao projeto e à gerência de sistemas que envolvem pessoas, materiais, equipamentos e ambiente. O curso visa formar engenheiros capazes de otimizar processos produtivos, aplicar métodos matemáticos e gerenciais para melhorar a produtividade e garantir a qualidade técnica e econômica das organizações.</p>
-        </main>
-                <footer>
-            <div>             
-                <a href="https://www.facebook.com/ifsppirituba" target="_blank">
-                    <img src="img/facebook.png" alt="Facebook" width="40">
-                </a>
-            </div>
-            <div>
-                <p>IFSP - Câmpus Pirituba - Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100</p>
-            </div>
-        </footer>
-    </div>
+    <header id="header-placeholder"></header>
+<br><br><br>
+<main class="main-puro">
+    <h1>Engenharia de Produção</h1>
+    <p><b>Objetivo Geral:</b></p>
+    <p>O curso de Engenharia de Produção do câmpus Pirituba foca na formação de profissionais capazes de gerenciar recursos humanos, financeiros e materiais para aumentar a produtividade de uma empresa. O diferencial deste curso é a união de conhecimentos técnicos de engenharia com bases sólidas de administração e economia. O aluno aprende a projetar e operar sistemas de produção complexos, garantindo a eficiência dos processos industriais e de serviços, sempre atento às normas de segurança e sustentabilidade ambiental exigidas pelo mercado atual.</p>
+</main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        function carregarComponente(id, arquivo) {
+            fetch(arquivo)
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById(id).innerHTML = data;
+                });
+        }
+
+        carregarComponente('header-placeholder', 'header.html');
+        carregarComponente('footer-placeholder', 'footer.html');
+    </script>
 </body>
 </html>

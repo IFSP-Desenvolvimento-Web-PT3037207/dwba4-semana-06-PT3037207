@@ -1,0 +1,279 @@
+/* Limpa as margens padrão e define a fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Barra de Navegação Escura */
+nav {
+    background-color: #333;
+    display: flex;
+    justify-content: space-between; /* Joga o "SOBRE" para o canto direito */
+    align-items: center;
+}
+
+.menu-links {
+    display: flex;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: inline-block;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Hover Vermelho */
+nav a:hover {
+    background-color: red;
+}
+
+/* Faixa Verde (Simulando o fundo que estica) */
+.faixa-verde {
+    background-color: #007F28;
+    padding: 0px;
+}
+
+.faixa-verde img {
+    max-width: 300px;
+}
+
+/* Conteúdo Principal Centralizado */
+main {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.titulo-evento {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Imagem Arredondada (Acontece no IFSP) */
+.img-evento {
+    width: 600px;
+    height: auto;
+    border-radius: 50% 50% 50% 50%; /* Arredonda apenas o topo para criar o efeito da imagem */
+    object-fit: cover;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: left; /* Alinhamento à esquerda */
+    padding: 20px;
+    border-top: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Garante que o ícone do Facebook não herde alinhamentos estranhos */
+footer a {
+    display: inline-block;
+}
+
+/* O retângulo pontilhado */
+.caixa-aniversario {
+    border: 1px solid #000; /* Linha sólida em vez de pontilhada */
+    padding: 10px;
+    margin: 20px 2%; /* O '2%' faz ela fechar um pouco antes do canto da tela */
+    text-align: center;
+    /* Removi o max-width para ela ir de uma extremidade a outra */
+}
+
+/* Título da Inovação */
+.titulo-inovacao {
+    font-weight: bold;
+    font-size: 20px;
+    margin: 30px 0 15px 0;
+    text-align: center;
+}
+
+/* Container para o vídeo ficar centralizado */
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* Estilização dos Formulários */
+fieldset {
+    margin: 10px 2%;
+    padding: 15px;
+    border: 1px double #000; /* Efeito de linha dupla que aparece na imagem */
+    text-align: left;
+}
+
+legend {
+    padding: 0 10px;
+    font-weight: normal;
+}
+
+/* Labels e Inputs */
+label {
+    margin-right: 10px;
+}
+
+input[type="text"], 
+input[type="password"], 
+input[type="email"], 
+input[type="url"], 
+select {
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+/* Faz os campos específicos ocuparem 100% da largura */
+.full-width {
+    width: 100%;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Botões Verdes do Professor */
+.btn-container {
+    padding: 0 2%; /* Mantém o alinhamento com os outros elementos da página */
+    margin-top: 10px;
+}
+
+.btn-verde {
+    width: 100%;
+    background-color: #4CAF50; /* Verde do IF */
+    color: white;
+    padding: 10px;
+    border: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-verde:hover {
+    background-color: #45a049;
+}
+
+/* Estilização específica do campo Selecione o Evento */
+select.full-width {
+    width: 100%;
+    display: block;
+    margin-top: 5px;
+    padding: 12px; /* Aumenta a altura interna para ficar gordinho */
+    background-color: #f0f0f0; /* Cinza claro do fundo */
+    border: 1px solid #ccc; /* Borda cinza suave */
+    border-radius: 4px; /* Leve arredondada nos cantos */
+    appearance: none; /* Remove o estilo padrão do sistema (opcional, dependendo do navegador) */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg%20xmlns%3D"http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg"%20width%3D"24"%20height%3D"24"%20viewBox%3D"0%200%2024%2024"><path%20fill%3D"%23333"%20d%3D"M7%2010l5%205%205-5z"%2F><%2Fsvg>'); /* Adiciona a setinha personalizada */
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 15px;
+    cursor: pointer;
+}
+
+/* Quando o usuário clica no campo */
+select.full-width:focus {
+    outline: none;
+    border-color: #999;
+    background-color: #e8e8e8; /* Escurece levemente ao clicar */
+}
+
+/* Ajustes para a página de contato */
+.secao-contato {
+    text-align: left; /* Título e lista alinhados à esquerda */
+    padding: 0 2%;
+}
+
+/* Estilização para o Textarea (Mensagem) */
+textarea.full-width {
+    width: 100%;
+    display: block;
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical; /* Permite aumentar a altura, mas não a largura */
+}
+
+.secao-contato ul {
+    padding-left: 25px; 
+    margin-top: 20px;
+}
+
+.secao-contato li {
+    margin-bottom: 20px; /* Espaçamento entre um item e outro */
+}
+
+.secao-contato li fieldset {
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%; /* Garante que ele use o espaço disponível corretamente */
+}
+
+/* Estilo para o container do dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Esconde o conteúdo do dropdown por padrão */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1; /* Cor de fundo clarinha como na imagem */
+    min-width: 250px; /* Largura para caber os nomes dos cursos */
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+/* Links dentro do dropdown */
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-transform: none; /* Mantém letras minusculas/maiusculas normais */
+    font-weight: normal;
+    text-align: left;
+    border-bottom: 1px solid #ddd; /* Linha sutil entre os cursos */
+}
+
+/* Muda a cor do link do curso quando passa o mouse */
+.dropdown-content a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+/* O "Pulo do Gato": Mostra o menu quando passa o mouse no container dropdown */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Mantém o botão principal vermelho quando o menu está aberto */
+.dropdown:hover .dropbtn {
+    background-color: red;
+}
+
+/* Estilo para deixar o conteúdo "puro" como o professor quer */
+.main-puro {
+    text-align: left !important; /* Força o alinhamento à esquerda */
+    padding: 0 !important;      /* Remove qualquer respiro lateral */
+    margin: 0 !important;       /* Cola na borda da tela */
+    display: block !important;
+}
+
+.main-puro h1 {
+    font-size: 24px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    /* Aqui não colocamos a linha verde, para parecer HTML padrão */
+}
+
+.main-puro p {
+    margin-bottom: 15px;
+    line-height: normal; /* Remove o espaçamento de linha moderno */
+}
